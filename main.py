@@ -50,12 +50,12 @@ def main():
     wechat_template_id = os.getenv("WECHAT_TEMPLATE_ID", "")
 
     # 邮件配置
-    email_enabled = os.getenv("EMAIL_ENABLED", "true").lower() == "true"
-    email_host = os.getenv("EMAIL_SMTP_HOST", "smtp.qq.com")
-    email_port = int(os.getenv("EMAIL_SMTP_PORT", "587"))
-    email_sender = os.getenv("EMAIL_SENDER", "")
-    email_password = os.getenv("EMAIL_PASSWORD", "")
-    email_receiver = os.getenv("EMAIL_RECEIVER", "")
+    # email_enabled = os.getenv("EMAIL_ENABLED", "true").lower() == "true"
+    # email_host = os.getenv("EMAIL_SMTP_HOST", "smtp.qq.com")
+    # email_port = int(os.getenv("EMAIL_SMTP_PORT", "587"))
+    # email_sender = os.getenv("EMAIL_SENDER", "")
+    # email_password = os.getenv("EMAIL_PASSWORD", "")
+    # email_receiver = os.getenv("EMAIL_RECEIVER", "")
 
     # 推送开关
     push_wechat = os.getenv("PUSH_WECHAT", "true").lower() == "true"
